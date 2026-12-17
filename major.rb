@@ -5,21 +5,21 @@
 class Major < Formula
   desc "Major CLI"
   homepage "https://github.com/major-technology/major"
-  version "1.0.27"
+  version "1.0.28"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.27/major_1.0.27_darwin_amd64.tar.gz"
-      sha256 "831a171f9382b548fbf5991e036d5ab08c8052d88c97f68e1c02b25b98608da8"
+      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.28/major_1.0.28_darwin_amd64.tar.gz"
+      sha256 "6fdb71fd513644d52a851211fc0e554a40cfc82092d02d94ccef583e19e25065"
 
       define_method(:install) do
         bin.install "major"
       end
     end
     if Hardware::CPU.arm?
-      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.27/major_1.0.27_darwin_arm64.tar.gz"
-      sha256 "4ec18bba83eb26874fe4465d9776ad2ca62b6ae8bdd37a2601ae1ceff92731b0"
+      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.28/major_1.0.28_darwin_arm64.tar.gz"
+      sha256 "c28def1d3ecd2e29cdefc0d02af82ba817038223b59c8997f49bf46553d466b8"
 
       define_method(:install) do
         bin.install "major"
@@ -29,15 +29,15 @@ class Major < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.27/major_1.0.27_linux_amd64.tar.gz"
-      sha256 "6ce6b2100054a09787412c912642734d439cfc24f321c2dd3ad4b2bf719b812e"
+      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.28/major_1.0.28_linux_amd64.tar.gz"
+      sha256 "95c18703b990cd91ac86eaf91c886e080b94309b5f032457446541ae1c8b9d78"
       define_method(:install) do
         bin.install "major"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.27/major_1.0.27_linux_arm64.tar.gz"
-      sha256 "dcf882848df24fd98cd271e5119555db9041df6cc41d200b368d90b11e1663fb"
+      url "https://major-cli-releases.s3.us-west-1.amazonaws.com/1.0.28/major_1.0.28_linux_arm64.tar.gz"
+      sha256 "eb7c34c5133df5194438ef5dfec83dca692e102d0ee0e04b26d7286e2da4a67c"
       define_method(:install) do
         bin.install "major"
       end
